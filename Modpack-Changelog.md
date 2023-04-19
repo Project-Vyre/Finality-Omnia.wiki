@@ -5,7 +5,9 @@
 ### Server 0.5.3se_b
 * Changed Better Compatibility Checker version to 0.5.3b
 
-§
+
+***
+
 
 ### Client 0.5.2a 
 * Corrected Electron Tube singularity recipe.
