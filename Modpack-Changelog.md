@@ -1,3 +1,4 @@
+# Version 0.5.3b (1.18.2)
 ### Client 0.5.3b
 * Fixed Auudio loading music files in loading world screen, music should only play on the main menu now.
 * Fixed ESSENTIAL conflicting with Simple Discord Rich Presence.
@@ -7,9 +8,7 @@
 * Changed Better Compatibility Checker version to 0.5.3b
 
 
-***
-
-
+# Version 0.5.2a (1.18.2)
 ### Client 0.5.2a 
 * Corrected Electron Tube singularity recipe.
 
