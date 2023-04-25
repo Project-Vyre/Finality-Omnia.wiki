@@ -1,4 +1,4 @@
-Welcome to the Fingularity modpack wiki!
+Welcome to the Finality modpack wiki!
 
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen! Also, the modpack icon and animated black hole among other assets and retextures are made by me using paint.NET or Blender or a combination of the two.
 
