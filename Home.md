@@ -5,6 +5,7 @@ This wiki is currently a work in progress and many updates will be made over tim
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
 * Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
+* Keep any black dye you have for use later... JEI will show you what Black Iron is used for.
 * The endgame was made with the expectation that you have figured out how to fully automate everything with Create.
 * Dungeons and other structures may be very rewarding! Exploration is recommended.
 * Enigmatic Legacy is a double edged sword. READ the tooltips.
@@ -14,7 +15,8 @@ There are multiple paths that you can take. You can check the recipes in JEI's s
 
 * You can make the Ultimerite set which then evolves into the Creativerite set.
 * You can make ProjectE's Gem armor and Red Matter tool set.
-* You can make Avaritia's Infinity set.
+* You can make Avaritia's Infinity armor set which provides permanent Night Vision and Speed on top of the god mode protection from the Creativerite set.
+  * Avaritia's tools are also more powerful, but also more destructive. The pickaxe alone mines a 16x9x16 area alone when you Shift + Right click to change it into a hammer, so be careful while using it.
 
 # Music Credits
 Please check out Cjbeards, very awesome music! [Cjbeards music is free use as mentioned here](https://docs.google.com/spreadsheets/d/1ZTM7nf4Uia19c-NQheqPnLAk1Bs6NS6XZiLt7Mk4Z1Q/edit#gid=0), but please check his [channel on YouTube.](https://www.youtube.com/channel/UCarvKz1XSCON68oeSZ1mlkg) I do not own any of his work or music. 
