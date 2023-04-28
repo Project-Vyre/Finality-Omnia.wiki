@@ -1,6 +1,20 @@
 Welcome to the Finality modpack wiki!
 
-This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen! Also, the modpack icon and animated black hole among other assets and retextures are made by me using paint.NET or Blender or a combination of the two.
+This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
+
+# Modpack Help & Advice
+I will write down more tips here as time goes on.
+* Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
+* The endgame was made with the expectation that you have figured out how to fully automate everything with Create.
+* Dungeons and other structures may be very rewarding! Exploration is recommended.
+* Enigmatic Legacy is a double edged sword. READ the tooltips.
+
+## Endgame Progression
+There are multiple paths that you can take. You can check the recipes in JEI's search menu.
+
+* You can make the Ultimerite set which then evolves into the Creativerite set.
+* You can make ProjectE's Gem armor and Red Matter tool set.
+* You can make Avaritia's Infinity set.
 
 # Music Credits
 Please check out Cjbeards, very awesome music! [Cjbeards music is free use as mentioned here](https://docs.google.com/spreadsheets/d/1ZTM7nf4Uia19c-NQheqPnLAk1Bs6NS6XZiLt7Mk4Z1Q/edit#gid=0), but please check his [channel on YouTube.](https://www.youtube.com/channel/UCarvKz1XSCON68oeSZ1mlkg) I do not own any of his work or music. 
@@ -9,12 +23,5 @@ Please check out Cjbeards, very awesome music! [Cjbeards music is free use as me
 * [menu3.ogg] [Cubeponk - Cjbeards & Fayr](https://youtu.be/Id2LUBrnHh4)
 * [menu4.ogg] [Mirror Mirror (Instrumental) - Cjbeards](https://youtu.be/u91uppHLfS4)
 
-# Modpack Help
-I will write down tips here as time goes on.
-
-## Endgame Progression
-There are multiple paths that you can take. You can check the recipes in JEI's search menu.
-
-* You can make the Ultimerite set which then evolves into the Creativerite set.
-* You can make ProjectE's Gem armor and Red Matter tool set.
-* You can make Avaritia's Infinity set.
+# Contributors
+Currently it is technically just me... It's also unfortunate to say that I might not be able to accomplish everything I wanted to with my modpack but I'll try to the best of my ability. Also, the modpack icon and animated black hole among other assets like the title and retextures are made by me using paint.NET or Blender or a combination of the two. The main menu animation took *forever* to render on my GTX 1660 Ti, even with the newest changes to the Cycles rendering engine so it might be a while before I try and tackle the suggestions that were said in the Create Discord server.
