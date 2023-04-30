@@ -1,8 +1,8 @@
 # Version 0.5.5b (1.18.2) **NOT RELEASED YET!**
 Some fixes, additions and removals. I will also be taking the time to rewrite my recipes to KubeJS and restylizing all the tips from the Tips mod.
 
-### Client 0.5.5b [Last updated 4.28.23 5:05 AM EST]
-* DO NOT UPDATE ARCHITECT'S PALETTE! Anything higher than `Architects-Palette-1.18.2-1.2.0.jar` will crash the modpack due to incompatibility with **Every Compat (Wood Good)**!
+### Client 0.5.5b [Last updated 4.30.23 5:05 AM EST]
+* The mod developers have fixed the issue on their end. ~~DO NOT UPDATE ARCHITECT'S PALETTE! Anything higher than `Architects-Palette-1.18.2-1.2.0.jar` will crash the modpack due to incompatibility with **Every Compat (Wood Good)**!~~
 * DO NOT CLICK ANY POTION EFFECTS IN THE INVENTORY GUI! It will crash the game! It is not caused by me.
 * This is embarrassing to mention, but I was half asleep while implementing Avaritia's recipes, but you should be able to fully progress through it now.
   * Forgot what I was typing here but I'll remember... hopefully?
@@ -25,6 +25,7 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
   * Ender Crop
   * Create: Ore Excavation
 * Updated the following mods:
+  * Architect's Palette
   * Aquaculture 2
   * Carry On, I would still err on the side of caution however. Developer patch notes below:
     * Fixed crash for other players when certain entities were carried
@@ -32,8 +33,11 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
     * Carry On no longer sends entity attack events on pickup
     * Fixed crash bug
   * Create Crafts & Additions
+  * Crafting Tweaks
   * Dimensional Dungeons
   * Drippy Loading Screen
+  * Every Compat (Wood Good)
+    * _Bumped Architect's palette version._
   * FancyMenu
   * Grimoire of Gaia 4
   * Ice and Fire: Dragons (numerous fixes from smbom_xela, thanks so much!)
@@ -46,6 +50,7 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
     * Fixed memory leak
   * Placebo
   * Stalwart Dungeons
+  * Waystones
 
 
 ### Server 0.5.5b
