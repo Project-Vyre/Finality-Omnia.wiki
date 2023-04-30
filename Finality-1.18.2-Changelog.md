@@ -1,7 +1,7 @@
 # Version 0.5.5b (1.18.2) **NOT RELEASED YET!**
 Some fixes, additions and removals. I will also be taking the time to rewrite my recipes to KubeJS and restylizing all the tips from the Tips mod.
 
-### Client 0.5.5b [Last updated 4.30.23 5:05 AM EST]
+### Client 0.5.5b [Last updated 4.30.23 5:10 PM EST]
 * The mod developers have fixed the issue on their end. ~~DO NOT UPDATE ARCHITECT'S PALETTE! Anything higher than `Architects-Palette-1.18.2-1.2.0.jar` will crash the modpack due to incompatibility with **Every Compat (Wood Good)**!~~
 * DO NOT CLICK ANY POTION EFFECTS IN THE INVENTORY GUI! It will crash the game! It is not caused by me.
 * This is embarrassing to mention, but I was half asleep while implementing Avaritia's recipes, but you should be able to fully progress through it now.
