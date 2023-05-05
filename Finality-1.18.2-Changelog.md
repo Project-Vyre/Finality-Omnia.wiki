@@ -1,5 +1,5 @@
 # Version 0.5.5b (1.18.2) **NOT RELEASED YET!**
-Some fixes, additions and removals. I will also be taking the time to rewrite my recipes to KubeJS and restylizing all the tips from the Tips mod.
+Some fixes, additions and removals. I will also be taking the time to rewrite my recipes in KubeJS. Restylizing all the tips from the Tips mod might have to wait for now, but I have added more to the Patchouli guide book for the modpack.
 
 ### Client 0.5.5b [Last updated 5.5.23 7:22 PM EST]
 * The mod developers have fixed the issue on their end. ~~DO NOT UPDATE ARCHITECT'S PALETTE! Anything higher than `Architects-Palette-1.18.2-1.2.0.jar` will crash the modpack due to incompatibility with **Every Compat (Wood Good)**!~~
