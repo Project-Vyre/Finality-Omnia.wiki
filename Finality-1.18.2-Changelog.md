@@ -49,7 +49,7 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
   * Supplementaries
     * Fixed memory leak
   * The Graveyard
-    * The developers have added boss music!
+    * The developers have added boss music! [Check it out here!](https://youtu.be/QizeNcMKeZI)
   * Placebo
   * Stalwart Dungeons
   * Waystones
