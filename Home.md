@@ -6,6 +6,14 @@ Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
 
 Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
+| Home Index |
+| Entry Name | Description |
+| ------------ | ---------- |
+| Modpack Help & Advice | Placeholder |
+| Contributors | Placeholder |
+
+***
+
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
 * Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
@@ -32,7 +40,20 @@ Please check out Cjbeards, very awesome music! [Cjbeards music is free use as me
 # Contributors
 Currently it is technically just me... It's also unfortunate to say that I might not be able to accomplish everything I wanted to with my modpack but I'll try to the best of my ability. Also, the modpack icon and animated black hole among other assets like the title and retextures are made by me using paint.NET or Blender or a combination of the two. The main menu animation took *forever* to render on my GTX 1660 Ti, even with the newest changes to the Cycles rendering engine so it might be a while before I try and tackle the suggestions that were said in the Create Discord server.
 
-As for people who *helped* with developing the modpack there's quite a few:
+As for people who *helped* me in the process of developing the modpack there's quite a few:
 * squoshi 
   * Check out their modpack Magna here: https://www.curseforge.com/minecraft/modpacks/magna
+  * A personal note to squoshi: You'll probably never see this but sorry for annoying you (if I did)
 * Reveter
+  * Thank you for providing the following script when KubeJS wasn't respecting NBT tags of Patchouli books:
+```js
+
+onEvent('item.tooltip', event => {
+    event.addAdvanced('patchouli:guide_book', ((item, advanced, text) => {
+        if (!item.hasNBT()) return;
+        if (item.nbt['patchouli:book'] == 'patchouli:tome_of_finality') {
+            text.add(Component.lightPurple("Hi! Please craft this book, it's important. - Overseers of Finality"))
+        }
+    }))
+})
+```
