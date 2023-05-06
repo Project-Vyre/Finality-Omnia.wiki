@@ -31,3 +31,8 @@ Please check out Cjbeards, very awesome music! [Cjbeards music is free use as me
 
 # Contributors
 Currently it is technically just me... It's also unfortunate to say that I might not be able to accomplish everything I wanted to with my modpack but I'll try to the best of my ability. Also, the modpack icon and animated black hole among other assets like the title and retextures are made by me using paint.NET or Blender or a combination of the two. The main menu animation took *forever* to render on my GTX 1660 Ti, even with the newest changes to the Cycles rendering engine so it might be a while before I try and tackle the suggestions that were said in the Create Discord server.
+
+As for people who *helped* with developing the modpack there's quite a few:
+* squoshi 
+  * Check out their modpack Magna here: https://www.curseforge.com/minecraft/modpacks/magna
+* Reveter
