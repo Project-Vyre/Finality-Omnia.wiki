@@ -5,6 +5,7 @@
 Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
 
+Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
 * Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
