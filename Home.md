@@ -6,13 +6,14 @@ Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
 
 Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
-| Home Index |
+
 | Entry Name | Description |
 | ------------ | ---------- |
-| Modpack Help & Advice | Placeholder |
-| Contributors | Placeholder |
+| Modpack Help & Advice | General help oriented towards beginners new to modded Minecraft. |
+| Contributors | People who have helped or contributed to the development of this modpack. |
 
 ***
+
 
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
