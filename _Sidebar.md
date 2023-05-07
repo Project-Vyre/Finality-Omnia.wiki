@@ -1,1 +1,1 @@
-uhhh
+[Home](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki)
