@@ -12,7 +12,6 @@ Also, you can check the Trello page here to see our progress on the modpack: htt
 
 ***
 
-
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
 * Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
@@ -24,7 +23,8 @@ I will write down more tips here as time goes on.
 ## Endgame Progression
 There are multiple paths that you can take. You can check the recipes in JEI's search menu.
 
-* You can make the Ultimerite set which then evolves into the Creativerite set.
+
 * You can make ProjectE's Gem armor and Red Matter tool set.
 * You can make Avaritia's Infinity armor set which provides permanent Night Vision and Speed on top of the god mode protection from the Creativerite set.
   * Avaritia's tools are also more powerful, but also more destructive. The pickaxe alone mines a 16x9x16 area alone when you Shift + Right click to change it into a hammer, so be careful while using it.
+* You can make the Ultimerite set which then evolves into the Creativerite set.
