@@ -39,11 +39,13 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
   * Every Compat (Wood Good)
     * _Bumped Architect's palette version._
   * FancyMenu
+  * Farmer's Delight
   * Grimoire of Gaia 4
   * Ice and Fire: Dragons (numerous fixes from smbom_xela, thanks so much!)
   * Inventory HUD+
   * Mantle (Tinker's Construct lib)
   * Occultism
+  * Sophisticated Core
   * Sophisticated Storage
   * Sophisticated Backpacks
   * Supplementaries
