@@ -1,3 +1,18 @@
+# Version 0.5.6b (1.18.2) 
+**This update is a work in progress, we are still testing on the multiplayer server.**
+
+After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid.
+
+* Carry On block blacklist additions:
+  * Blacklisted Shetiphian's ender chests and ender tanks from being picked up with Carry On to prevent their appearance from changing as they reverted back to their pre-upgrade texture but still kept their functionality.
+  * Blacklisted Refined Storage blocks from being picked up by Carry On due to previously causing a crash in a previous playthrough.
+
+* Removed the following mods:
+  * Inventory Sorter by cpw
+    * This actually doesn't add much to the game as the majority of players are aware of how to use the functions provided by the mod. Quark is better at presenting its sorting function visually.
+
+***
+
 # Version 0.5.5b (1.18.2)
 Some fixes, additions and removals. I will also be taking the time to rewrite my recipes in KubeJS. Restylizing all the tips from the Tips mod might have to wait for now, but I have added more to the Patchouli guide book for the modpack.
 
@@ -60,8 +75,11 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
 ### Server 0.5.5b
 * Placeholder text
 
+***
+
 # Version 0.5.4b (1.18.2)
 This is not exactly a minor patch as some major modifications were finally achieved for removing Avaritia's default recipes and updating the Tome of Finality.
+
 ### Client 0.5.4b
 * FancyMenu and DrippyLoading screen updated.
 * Applied customizations to tooltips. Please let me know if it looks bad!
@@ -76,6 +94,8 @@ This is not exactly a minor patch as some major modifications were finally achie
 * Synchronized Patchouli
 * Added KubeJS with removal scripts.
 
+***
+
 # Version 0.5.3b (1.18.2)
 This version of the modpack is not going to be accessible on CF as the modpack and server pack were not uploaded correctly and resulted in file hash conflicts despite additional changes.
 
@@ -84,10 +104,10 @@ This version of the modpack is not going to be accessible on CF as the modpack a
 * Fixed ESSENTIAL conflicting with Simple Discord Rich Presence.
 * 0.5.3b Re-released again because I forgot to change a config file for FancyMenu
 
-
 ### Server 0.5.3se_b
 * Changed Better Compatibility Checker version to 0.5.3b
 
+***
 
 # Version 0.5.2a (1.18.2)
 ### Client 0.5.2a 
