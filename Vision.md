@@ -1,7 +1,9 @@
-Just going to port this over from Google Docs as Google's policy states that inactivity for two years will result in an account being marked for inactivity and documents will start being deleted. Beyond this line is the start of the document. Initial commit is from the Doc which admittedly has not been updated for a while. Some lines don't apply at the present as I have figured out how to properly set up ExtendedCrafting's singularities. Not all formatting from Google Docs can be preserved, so please bear that in mind. - CelestialAbyss
+Just going to port this over from Google Docs as Google's policy states that inactivity for two years will result in an account being marked for inactivity and documents will start being deleted. Beyond this line is the start of the document. Initial commit is from the Doc which admittedly has not been updated for a while. Some lines don't apply at the present as I have figured out how to properly set up ExtendedCrafting's singularities. Not all formatting from Google Docs can be preserved, so please bear that in mind.
+
+If Google does not delete *published to web* documents, these should hopefully be unaffected.
 
 [First version](https://docs.google.com/document/d/e/2PACX-1vS7n35FTBAJErTsGLLLywmPbInW-p2bi5kaR5d0eR5DJUp-sqPRxmbnfBktUIxnLEBVNJgBQVVtwuYF/pub)
-[Revised version]
+[Revised version](https://docs.google.com/document/d/e/2PACX-1vRPk81yOaP3YWmC4eyq8idNQ0IZYokunfKL3GfF6I2nyrADRQLfwcdczSk2MfqQduZzDuO803xUWIyN/pub)
 
 ***
 
