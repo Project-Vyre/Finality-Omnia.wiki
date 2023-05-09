@@ -3,7 +3,7 @@
 
 After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid.
 
-## 0.5.6b recipe changes
+## 0.5.6b Recipe Changes
 ### Ars Nouveau recipe changes
   * Spell Book Tier 1 has been reverted back to iron tools, but still requires entry to the Twilight Forest. However, players will now also have to get into Blue Skies to obtain an iron equivalent ore called Charoite.
   * Spell Book Tier 2 remains mostly unchanged, but the precision mechanism at the end has been removed and replaced with a blaze cake.
@@ -13,6 +13,7 @@ After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book 
 * Carry On block blacklist additions:
   * Blacklisted Shetiphian's ender chests and ender tanks from being picked up with Carry On to prevent their appearance from changing as they reverted back to their pre-upgrade texture but still kept their functionality.
   * Blacklisted Refined Storage blocks from being picked up by Carry On due to previously causing a crash in a previous playthrough.
+* Corrected FTB Quests progression on the Ring of the Seven Curses. Now relies on the Advancement built into the Enigmatic Legacy mod instead.
 
 * Removed the following mods:
   * Inventory Sorter by cpw
