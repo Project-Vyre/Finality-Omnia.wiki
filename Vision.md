@@ -1,0 +1,1 @@
+Just going to port this over from Google Docs as Google's policy states that inactivity for two years will result in an account being marked for inactivity and documents will start being deleted.
