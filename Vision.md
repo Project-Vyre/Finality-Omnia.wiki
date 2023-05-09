@@ -3,9 +3,13 @@ Just going to port this over from Google Docs as Google's policy states that ina
 ***
 
 File name: Finality Progression [Revised] (Forge)
+
 Title: Finality
+
 Subtitle: (For MC 1.19.2 & 1.18.2) The one modpack that combines Create with the extremes of extreme.
+
 Created: Mar 15 2023
+
 Last modified date: Apr 13 2023
 
 This is the revised version due to technical issues implementing recipes and changing costs of singularities.
