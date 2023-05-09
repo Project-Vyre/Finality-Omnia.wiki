@@ -14,7 +14,16 @@ After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book 
   * Blacklisted Shetiphian's ender chests and ender tanks from being picked up with Carry On to prevent their appearance from changing as they reverted back to their pre-upgrade texture but still kept their functionality.
   * Blacklisted Refined Storage blocks from being picked up by Carry On due to previously causing a crash in a previous playthrough.
 * Corrected FTB Quests progression on the Ring of the Seven Curses. Now relies on the Advancement built into the Enigmatic Legacy mod instead.
-
+* Updated the following mods:
+  * Create Crafts & Additions `createaddition-forge-1.18.2-20230507a`
+    * Fixed crash when using some non-English system languages.
+    * Fixed Energy Condition crash.
+    * General Improvements
+  * Unusual End `UnusualEnd1.18.2_V1.4.1.jar`
+    * Added 2 Advancements
+    * Tweaked a bit the advancements progression
+    * Added 2 new vanilla wandering traders trades (Void Totem + Firefly Bucket)
+    * Changed the mod icon and author name (Sweetygamer2 -> Sweetygamer)
 * Removed the following mods:
   * Inventory Sorter by cpw
     * This actually doesn't add much to the game as the majority of players are aware of how to use the functions provided by the mod. Quark is better at presenting its sorting function visually.
