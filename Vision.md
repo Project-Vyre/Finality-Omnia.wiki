@@ -18,9 +18,11 @@ Created: Mar 15 2023
 
 Last modified date: Apr 13 2023
 
+# Finality Progression [Revised] (Forge)
+
 This is the revised version due to technical issues implementing recipes and changing costs of singularities.
 
-# Avaritia + Extended Crafting
+## Avaritia + Extended Crafting
 Subtitle: The mod to end all mods, again.
 
 In essence, the steps are:
