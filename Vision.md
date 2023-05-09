@@ -3,6 +3,7 @@ Just going to port this over from Google Docs as Google's policy states that ina
 If Google does not delete *published to web* documents, these should hopefully be unaffected.
 
 [First version](https://docs.google.com/document/d/e/2PACX-1vS7n35FTBAJErTsGLLLywmPbInW-p2bi5kaR5d0eR5DJUp-sqPRxmbnfBktUIxnLEBVNJgBQVVtwuYF/pub)
+
 [Revised version](https://docs.google.com/document/d/e/2PACX-1vRPk81yOaP3YWmC4eyq8idNQ0IZYokunfKL3GfF6I2nyrADRQLfwcdczSk2MfqQduZzDuO803xUWIyN/pub)
 
 ***
