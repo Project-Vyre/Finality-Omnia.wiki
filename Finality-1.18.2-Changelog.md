@@ -13,7 +13,8 @@ After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book 
 * Carry On block blacklist additions:
   * Blacklisted Shetiphian's ender chests and ender tanks from being picked up with Carry On to prevent their appearance from changing as they reverted back to their pre-upgrade texture but still kept their functionality.
   * Blacklisted Refined Storage blocks from being picked up by Carry On due to previously causing a crash in a previous playthrough.
-* Corrected FTB Quests progression on the Ring of the Seven Curses. Now relies on the Advancement built into the Enigmatic Legacy mod instead.
+* Corrected FTB Quests progression on the Ring of the Seven Curses. 
+  * Now relies on the Advancement built into the Enigmatic Legacy mod instead.
 * Updated the following mods:
   * Create Crafts & Additions `createaddition-forge-1.18.2-20230507a`
     * Fixed crash when using some non-English system languages.
