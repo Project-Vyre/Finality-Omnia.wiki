@@ -1,7 +1,7 @@
 # Version 0.5.6b (1.18.2) 
 **This update is a work in progress, we are still testing version 0.5.5b on the multiplayer server.**
 
-After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid.
+After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid. Also replaced `Simple Discord Rich Presence` by Sunekaer with `Simple Discord RPC` by hyperionsa
 
 ## Recipe Changes
 ### Ars Nouveau recipe changes
