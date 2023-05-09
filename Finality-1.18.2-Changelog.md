@@ -3,12 +3,16 @@
 
 After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid.
 
-## 0.5.6b Recipe Changes
+## Recipe Changes
 ### Ars Nouveau recipe changes
   * Spell Book Tier 1 has been reverted back to iron tools, but still requires entry to the Twilight Forest. However, players will now also have to get into Blue Skies to obtain an iron equivalent ore called Charoite.
   * Spell Book Tier 2 remains mostly unchanged, but the precision mechanism at the end has been removed and replaced with a blaze cake.
   * Spell Book Tier 3 still requires ProjectE's dark matter (which is *much* easier to obtain in my modpack if you dedicate a Create coal manufacturing factory) but Crystaltine Ingots have been removed. Now requires 2 Dark Matter orbs and 3 of Create's precision mechanisms. The requirement for the Enhanced Ender Catalyst, Wilden Tribute and Minecraft's Undying Totem remains the same.
 
+## FTB Quests changes
+* Added the Architect Age
+* Added some quests (they are currently placeholders) into the Botania chapter.
+* Added some names to some quests.
 ## Other changes
 * Carry On block blacklist additions:
   * Blacklisted Shetiphian's ender chests and ender tanks from being picked up with Carry On to prevent their appearance from changing as they reverted back to their pre-upgrade texture but still kept their functionality.
