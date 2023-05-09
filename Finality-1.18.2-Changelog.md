@@ -81,7 +81,7 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
 
 
 ### Server 0.5.5b
-* Placeholder text
+* Changed Better Compatibility Checker version to 0.5.5b
 
 ***
 
