@@ -5,7 +5,7 @@ This wiki is currently a work in progress and many updates will be made over tim
 
 Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
 
-If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is being worked on. You can see it here: https://project-vyre.github.io/mc-web/
+If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is being worked on. You can visit it with the following link: https://project-vyre.github.io/mc-web/
 
 | Entry Name | Description |
 | ------------ | ---------- |
