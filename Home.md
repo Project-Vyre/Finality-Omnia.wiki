@@ -15,7 +15,9 @@ If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is
 ***
 
 # Important Notices
-* 
+There are a few important things that I feel that I should mention to players of the mudpack.
+1. The 1.19.2 variant of the Finality modpack **does not** contain the Cracker's Wither Storm Mod as the developer will not be back porting the newest features of the mod which includes the Withered Beacon and Withered Support beacons to MC 1.19.2.
+2. L_Ender will not be back porting his newest boss, the Harbinger, to 1.18.2. If you want the newest items from the Cataclysm mod, play on the 1.19.2 variant. The blank quests in the FTB Quests page are there to serve as placeholders to make it easier to port the quest trees over to the 1.19.2 variant once the 1.18.2 variant is around 80% - 95% finalized.
 
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
