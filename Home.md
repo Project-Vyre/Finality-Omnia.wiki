@@ -14,6 +14,9 @@ If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is
 
 ***
 
+# Important Notices
+* 
+
 # Modpack Help & Advice
 I will write down more tips here as time goes on.
 * Thanks to Mystical Agriculture, everything is significantly easier to acquire. Build and create to your heart's desire!
