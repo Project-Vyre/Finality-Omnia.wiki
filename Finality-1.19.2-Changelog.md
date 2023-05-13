@@ -7,8 +7,33 @@ Not publicly released yet.
 I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite.
 
 ## Mod changes
+Below are lists for updated, removed or added mods, if applicable.
+
 ### Updated mods
-* Quark
+* Quark has been updated to `Quark-3.4-399.jar`. Vazkii's changelog is below.
+  - Added a config option to the general config that allows for disabled items to stay visible
+  - Added Pathfinder's Quill, a new item that generates a Pathfinder Map over time, to help lower server stress - any previous ways to acquire Pathfinder Maps now provide the same Pathfinder's Quill
+  - Added Slimes splitting into Magma Cubes if they die from Magma damage
+  - Added some more celebration days to the q button (mostly VM team member birthdays)
+  - Fixed Forgotten Hat not having the forge:helmets tag
+  - Fixed incorrect face culling logic for Bamboo Carpets when Rubidium is used
+  - Fixed Leaf Carpets not having map colors
+  - Fixed Tetra hoes not breaking in an area
+  - Improved the config for the Pathfinder Maps module with more modularity
+  - Lowered the drop rate of saplings from Blossom trees by a lot to be more in line with other trees
+  - Monster box mob spawns are now controlled by the quark:monster_box_spawns loot table (all entries must be mob eggs)
+  - Usage Ticker should now correctly pick up ammo from Guns Without Roses and other projectile weapon mods
+  - Wandering Traders will now always carry a random Pathfinder's Quill (configurable)
 * Moonlight Lib
-* Integrated Dungeons and Structures
-* Hypothermic
+  * Removed some early Items class classloading so we don't erroneously get the blame for other mods failed mixins
+* Integrated Dungeons and Structures has been updated to `idas_forge-1.7.1+1.19.2.jar`
+  * Fixed an issue with the structure set to avoid list not working, therefore fixing all issues with structure collision
+  * Fixed a typo in the Sunken Ship advancement
+  * Added lore books by AncientWiserOne to the Ancient Mines
+  * Added lore books by Mothrin to the Witch's Treestump
+  * Added lore books by Hisakid to the Haunted Manor
+  * Make sure to update the config pack if you're using!
+* Hypothermic has been updated to `v2.1.0.1`
+  * Fixed freezing being too slow
+  * Cold Resistance potions now work
+  * Removed Freeze Protection
