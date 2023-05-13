@@ -5,10 +5,11 @@ Not publicly released yet. Also, FTB Quests now requires `Forge 43.2.8` or highe
 
 I also just realized I deleted my `en_us` corrections for the Cataclysm mod, sooo there's that.
 
-# Recipe changes
+## Recipe changes
 I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite, though not as much time as the KubeJS rewrite for the 1.18.2 variant due to many of the recipes already existing and CraftTweaker being unable to remove all of Avaritia1.1x's recipes.
 
 * Using the old recipe for Ars Noveau's spell book for Tier 1 as I have verified in-game that the spell book is made. This does mean you will have to get a full set of Steeleaf tools, however. KubeJS for some reason can't use Steeleaf tools as ingredients.
+* Synchronized the recipe change for the Tier 3 Ars Nouveau spell book to utilize the 3 Precision Mechanisms and 2 Dark Matter orbs over the old recipe which utilized 2 Crystaltine Ingots.
 
 ## Mod changes
 Below are lists for updated, removed or added mods, if applicable.
