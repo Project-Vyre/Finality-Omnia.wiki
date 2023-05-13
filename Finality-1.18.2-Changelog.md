@@ -1,3 +1,17 @@
+# Version 0.5.7b (1.18.2)
+Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better.
+
+## Recipe changes
+
+
+## Mod changes
+* Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
+  * Fixed an issue with the structure set to avoid list not working, therefore fixing all issues with structure collision
+  * Fixed a typo in the Sunken Ship advancement
+  * Added lore books by Mothrin to the Withc's Treestump
+  * Added lore books by Hisakid to the Haunted Manor
+  * Make sure to update the config pack if you're using!
+
 # Version 0.5.6b (1.18.2) 
 **This update has been released, but there may still be issues that we haven't caught yet. Please let us know.**
 
