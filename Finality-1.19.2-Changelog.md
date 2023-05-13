@@ -3,6 +3,8 @@ Currently prioritizing the 1.18.2 version to make it easier for me to transfer s
 # v0.4.1 Changelog
 Not publicly released yet. Also, FTB Quests now requires `Forge 43.2.8` or higher now, so hopefully there aren't any broken interactions between mods. I read the changelogs and I will first release the 1.19.2 variant of the modpack on `Forge 43.2.11`. If there are any issues I will revert it back to `Forge 43.29`.
 
+I also just realized I deleted my `en_us` corrections for the Cataclysm mod, sooo there's that.
+
 # Recipe changes
 I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite, though not as much time as the KubeJS rewrite for the 1.18.2 variant due to many of the recipes already existing and CraftTweaker being unable to remove all of Avaritia1.1x's recipes.
 
