@@ -5,6 +5,7 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 
 ## Mod additions
 * Added Hypothermic by MuffinsQw
+  * Just carrying this over from the 1.19.2 variant of the modpack.
 
 ## Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
