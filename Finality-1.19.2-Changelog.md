@@ -8,6 +8,9 @@ I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this mi
 
 ## Mod changes
 Below are lists for updated, removed or added mods, if applicable.
+### Added mods
+* Re-added Golden Hoppers
+  * I forgot to re-add this, oops
 
 ### Updated mods
 * Quark has been updated to `Quark-3.4-399.jar`. Vazkii's changelog is below.
