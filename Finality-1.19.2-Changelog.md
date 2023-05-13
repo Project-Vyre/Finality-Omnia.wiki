@@ -4,7 +4,7 @@ Currently prioritizing the 1.18.2 version to make it easier for me to transfer s
 Not publicly released yet.
 
 # Recipe changes
-I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite.
+I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite, though not as much time as the KubeJS rewrite for the 1.18.2 variant due to many of the recipes already existing and CraftTweaker being unable to remove all of Avaritia1.1x's recipes.
 
 ## Mod changes
 Below are lists for updated, removed or added mods, if applicable.
