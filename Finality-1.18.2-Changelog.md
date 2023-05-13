@@ -3,14 +3,18 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 
 ## Recipe changes
 
+## Mod additions
+* Added Hypothermic by MuffinsQw
 
-## Mod changes
+## Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
   * Fixed an issue with the structure set to avoid list not working, therefore fixing all issues with structure collision
   * Fixed a typo in the Sunken Ship advancement
   * Added lore books by Mothrin to the Withc's Treestump
   * Added lore books by Hisakid to the Haunted Manor
   * Make sure to update the config pack if you're using!
+
+***
 
 # Version 0.5.6b (1.18.2) 
 **This update has been released, but there may still be issues that we haven't caught yet. Please let us know.**
@@ -55,7 +59,6 @@ This update is NOT game breaking, so there is no need to create a new world.
 
 # Version 0.5.5b (1.18.2)
 Some fixes, additions and removals. I will also be taking the time to rewrite my recipes in KubeJS. Restylizing all the tips from the Tips mod might have to wait for now, but I have added more to the Patchouli guidebook for the modpack.
-
 
 ### Client 0.5.5b [Last updated 5.5.23 7:22 PM EST]
 * The mod developers have fixed the issue on their end. ~~DO NOT UPDATE ARCHITECT'S PALETTE! Anything higher than `Architects-Palette-1.18.2-1.2.0.jar` will crash the modpack due to incompatibility with **Every Compat (Wood Good)**!~~
@@ -111,7 +114,6 @@ Some fixes, additions and removals. I will also be taking the time to rewrite my
   * Placebo
   * Stalwart Dungeons
   * Waystones
-
 
 ### Server 0.5.5b
 * Changed Better Compatibility Checker version to 0.5.5b
