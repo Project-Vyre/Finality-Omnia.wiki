@@ -21,6 +21,11 @@ Below are lists for updated, removed or added mods, if applicable.
   * I forgot to re-add this, oops
 * Added Villager Names by Serilum
 * Added Healing Campfire by Serilum
+* Added KubeJS as the global datapack loader because Paxi and OpenLoader were not granting the modpack's Patchouli guidebook.
+
+### Removed mods
+* Removed OpenLoader by DarkhaxDev 
+  * Also tried Paxi by YOUNGNICKYUNG to see if it would solve the issue with the modpack's Patchouli guidebook which unfortunately that didn't work as well.
 
 ### Updated mods
 * Quark has been updated to `Quark-3.4-399.jar`. Vazkii's changelog is below.
