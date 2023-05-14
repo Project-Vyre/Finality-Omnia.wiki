@@ -3,6 +3,11 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 
 ## Recipe changes
 
+## Item removals
+* Removed and hid Warp Plates
+* Removed and hid Warp Dust
+* Removed and hid Attuned Shards
+
 ## Mod additions
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
