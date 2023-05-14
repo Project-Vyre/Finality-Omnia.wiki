@@ -25,7 +25,7 @@ I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this mi
 Below are lists for updated, removed or added mods, if applicable.
 ### Added mods
 * Re-added OpenLoader
-  * It did not seem like the datapacks were being applied by KubeJS, so OpenLoader is being reinstated.
+  * It did not seem like the datapacks for CraisinLord's structure mods were being applied by KubeJS, so OpenLoader is being reinstated.
 * Re-added Golden Hoppers
   * I forgot to re-add this, oops
 * Added Villager Names by Serilum
