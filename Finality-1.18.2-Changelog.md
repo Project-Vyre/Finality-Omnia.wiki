@@ -15,6 +15,11 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
   * Added lore books by Hisakid to the Haunted Manor
   * Make sure to update the config pack if you're using!
 
+## Removed mods
+* Removed Better FPS - Render Distance
+* Removed Server Performance - Smooth Chunk Save
+* Removed Dynamic View
+
 ***
 
 # Version 0.5.6b (1.18.2) 
