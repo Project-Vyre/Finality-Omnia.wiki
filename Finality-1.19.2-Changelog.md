@@ -46,3 +46,7 @@ Below are lists for updated, removed or added mods, if applicable.
   * Fixed freezing being too slow
   * Cold Resistance potions now work
   * Removed Freeze Protection
+* Upgraded Netherite has been updated to `upgradednetherite-1.18.2-5.1.0.9-release` developer's notes below...
+  * Fix Crossbow
+* Upgraded Netherite: Ultimerite has been updated to `upgradednetherite_ultimate-1.19.2-4.1.0.4-release` developer's notes below...
+  * Fix Crossbow
