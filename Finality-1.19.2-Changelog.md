@@ -10,6 +10,7 @@ I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this mi
 
 * Using the old recipe for Ars Noveau's spell book for Tier 1 as I have verified in-game that the spell book is made. This does mean you will have to get a full set of Steeleaf tools, however. KubeJS for some reason can't use Steeleaf tools as ingredients.
 * Synchronized the recipe change for the Tier 3 Ars Nouveau spell book to utilize the 3 Precision Mechanisms and 2 Dark Matter orbs over the old recipe which utilized 2 Crystaltine Ingots.
+* Partially synchronized the recipes for the Creativerite Ingot failure outputs, just to keep it different from the 1.18.2 variant.
 
 ## Mod changes
 Below are lists for updated, removed or added mods, if applicable.
