@@ -7,10 +7,11 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 Three new mod additions, and one carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
+
 * Added Some Assembly Required
-  * Thank you to Juni for showing me Some Assembly Required
-* Added Molten Vents and Molten Geodes
-  * Thank you to Juni for showing me these two
+* Added Molten Vents
+* Added Molten Geodes
+  * Thank you to Juni Knytt from the Create Discord server for showing me these three mods ^-^
 
 ## Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
