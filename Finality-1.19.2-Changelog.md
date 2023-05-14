@@ -9,6 +9,9 @@ I also just realized I deleted my `en_us` corrections for the Cataclysm mod, soo
 
 Also just imported the FancyMenu layout from the 1.18.2 variant, though maintaining both menus to look *exactly* the same the whole time is probably not doable over the long term.
 
+## Config changes
+* Thanks to CF's rejection, I was given the chance to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. 
+
 ## Recipe changes
 I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite the new recipes. It won't take as much time as the KubeJS rewrite for the 1.18.2 variant due to many of the recipes already existing and CraftTweaker being unable to remove all of Avaritia1.1x's recipes. 
 
