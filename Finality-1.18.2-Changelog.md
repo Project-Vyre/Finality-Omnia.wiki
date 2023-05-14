@@ -20,6 +20,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Molten Geodes
 * Added Aileron
 * Added Elytra Bounce
+* Added Etched
   * Thank you to Juni Knytt from the Create Discord server for showing me these mods ^-^
 
 ## Mod updates
