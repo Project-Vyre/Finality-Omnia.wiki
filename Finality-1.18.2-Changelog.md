@@ -1,12 +1,20 @@
 # Version 0.5.7b (1.18.2)
 Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better.
 
+## Quest changes
+* Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
+
+## Config changes
+* Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
+
 ## Recipe changes
+None at the moment.
 
 ## Item removals
-* Removed and hid Warp Plates
-* Removed and hid Warp Dust
-* Removed and hid Attuned Shards
+* Waystones related items
+  * Removed and hid Warp Plates
+  * Removed and hid Warp Dust
+  * Removed and hid Attuned Shards
 
 ## Mod additions
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
@@ -27,7 +35,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
   * Fixed an issue with the structure set to avoid list not working, therefore fixing all issues with structure collision
   * Fixed a typo in the Sunken Ship advancement
-  * Added lore books by Mothrin to the Withc's Treestump
+  * Added lore books by Mothrin to the Witch's Treestump
   * Added lore books by Hisakid to the Haunted Manor
   * Make sure to update the config pack if you're using!
 
