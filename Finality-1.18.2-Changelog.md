@@ -26,7 +26,7 @@ These three mods were removed as my FPS dropped considerably after installing th
 # Version 0.5.6b (1.18.2) 
 **This update has been released, but there may still be issues that we haven't caught yet. Please let us know.**
 
-After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid. Also replaced `Simple Discord Rich Presence` by Sunekaer with `Simple Discord RPC` by hyperionsa 
+After play testing on the multiplayer server, the Ars Nouveau Tier 1 spell book recipe did not function with Twilight Forest's Steeleaf shovel, pickaxe, axe and sword for unknown reasons despite working previously. **(Edit: At that time I was using CraftTweaker to handle all the modpack recipes, which would explain why the Steeleaf tool recipe worked previously before switching over to KubeJS. Just remembered this while developing the 1.19.2 variant on 5.14.23 2:30 AM EST)** I did not write the recipe script to respect any NBT tags or detect enchantments, so the recipe *should* have been valid. Also replaced `Simple Discord Rich Presence` by Sunekaer with `Simple Discord RPC` by hyperionsa 
 
 This update is NOT game breaking, so there is no need to create a new world.
 
