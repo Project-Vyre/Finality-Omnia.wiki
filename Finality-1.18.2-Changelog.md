@@ -4,13 +4,16 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 ## Recipe changes
 
 ## Mod additions
-Three new mod additions, and one carried over from the 1.19.2 modpack variant.
+Five new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
-
+* Added Create Enchantment Industries
+  * Apparently forgot to add this one over from the 1.19.2 variant as well.
 * Added Some Assembly Required
 * Added Molten Vents
 * Added Molten Geodes
+* Added Aileron
+* Added Elytra Bounce
   * Thank you to Juni Knytt from the Create Discord server for showing me these three mods ^-^
 
 ## Mod updates
