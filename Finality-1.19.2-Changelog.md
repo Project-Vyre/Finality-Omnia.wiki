@@ -21,6 +21,8 @@ I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this mi
 ## Mod changes
 Below are lists for updated, removed or added mods, if applicable.
 ### Added mods
+* Re-added OpenLoader
+  * It did not seem like the datapacks were being applied by KubeJS, so OpenLoader is being reinstated.
 * Re-added Golden Hoppers
   * I forgot to re-add this, oops
 * Added Villager Names by Serilum
@@ -28,7 +30,7 @@ Below are lists for updated, removed or added mods, if applicable.
 * Added KubeJS as the global datapack loader because Paxi and OpenLoader were not granting the modpack's Patchouli guidebook.
 
 ### Removed mods
-* Removed OpenLoader by DarkhaxDev 
+* ~~Removed OpenLoader by DarkhaxDev~~ 
   * Also tried Paxi by YOUNGNICKYUNG to see if it would solve the issue with the modpack's Patchouli guidebook which unfortunately that didn't work as well.
 * Removed Better FPS - Render Distance
 * Removed Server Performance - Smooth Chunk Save
