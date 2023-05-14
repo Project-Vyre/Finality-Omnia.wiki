@@ -26,6 +26,9 @@ Below are lists for updated, removed or added mods, if applicable.
 ### Removed mods
 * Removed OpenLoader by DarkhaxDev 
   * Also tried Paxi by YOUNGNICKYUNG to see if it would solve the issue with the modpack's Patchouli guidebook which unfortunately that didn't work as well.
+* Removed Better FPS - Render Distance
+* Removed Server Performance - Smooth Chunk Save
+* Removed Dynamic View
 
 ### Updated mods
 * Quark has been updated to `Quark-3.4-399.jar`. Vazkii's changelog is below.
