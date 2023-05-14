@@ -29,6 +29,7 @@ Below are lists for updated, removed or added mods, if applicable.
 * Removed Better FPS - Render Distance
 * Removed Server Performance - Smooth Chunk Save
 * Removed Dynamic View
+* Removed XP Tome
 
 ### Updated mods
 * Quark has been updated to `Quark-3.4-399.jar`. Vazkii's changelog is below.
