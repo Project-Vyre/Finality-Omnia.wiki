@@ -5,6 +5,8 @@ Now (in the process of being approved by CF) released, but I may have forgotten 
 
 I also just realized I deleted my `en_us` corrections for the Cataclysm mod, sooo there's that.
 
+Also just imported the FancyMenu layout from the 1.18.2 variant, though maintaining both menus to look *exactly* the same the whole time is probably not doable over the long term.
+
 ## Recipe changes
 I will be using CraftTweaker to handle recipes in the 1.19.2 variant, so this might take some time to rewrite the new recipes. It won't take as much time as the KubeJS rewrite for the 1.18.2 variant due to many of the recipes already existing and CraftTweaker being unable to remove all of Avaritia1.1x's recipes. 
 
