@@ -12,6 +12,8 @@ All patch notes related to FTB Quests and the Tome of Finality.
   * Added Spice it Up! to this new chapter group to start the decor quests.
 * Changed description lines on `Hi! Welcome to Finality` from:
 
+| Line # | Text |
+| --- | --- |
 | Line 1 | Ensure your difficulty is on Hard for maximum suffering. |
 | Line 2 | Patchouli book granting has been fixed! | 
 | Line 3 | If you lose it, it's reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the book with two sticks! |
@@ -19,6 +21,8 @@ All patch notes related to FTB Quests and the Tome of Finality.
 
 to
 
+| Line # | Text |
+| --- | --- |
 | Line 1 | If you wish to play the modpack on its intended difficulty, set the difficulty to Hard. |
 | Line 2 | If you lose the Tome of Finality, it is reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the guidebook with two sticks! |
 | Line 3 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
