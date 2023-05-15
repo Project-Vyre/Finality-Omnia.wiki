@@ -1,4 +1,4 @@
-<p align="center" dir="auto"><a href="https://"><img src="https://img.shields.io/badge/1.19.2%20Modpack%20variant%20status-In%20progress-EB459E"></a> <a href="https://"><img src="https://img.shields.io/badge/1.18.2%20Modpack%20variant%20status-Public%20Beta-8847ff"></a></p>
+<p align="center" dir="auto"><a href="https://"><img src="https://img.shields.io/badge/1.19.2%20Modpack%20variant%20status-Public%20Beta-EB459E"></a> <a href="https://"><img src="https://img.shields.io/badge/1.18.2%20Modpack%20variant%20status-Public%20Beta-8847ff"></a></p>
 
 Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
