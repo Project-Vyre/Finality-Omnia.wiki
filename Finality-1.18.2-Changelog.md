@@ -35,6 +35,9 @@ to
 * Added new tooltip lines to the Tome of Finality.
 * Added a title for a spotlight page featuring the Ring of the Seven Curses to better fit. Also edited some text to make it clearer that it is permanent.
 * Added entry `Modified MC Recipes` entry in the Genesis category.
+* Added more information into certain entries in the Momentum category.
+* Added the Create: Central Kitchen entry in the Sustenance category.
+* Added the BIG SANDWICH entry in the Sustenance category.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
