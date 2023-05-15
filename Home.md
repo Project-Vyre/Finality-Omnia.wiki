@@ -10,7 +10,9 @@ If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is
 | Entry Name | Description |
 | ------------ | ---------- |
 | [Modpack Help & Advice](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki#modpack-help--advice) | General help oriented towards beginners new to modded Minecraft. |
-| Contributors | People who have helped or contributed to the development of this modpack. |
+| Credits & Contributors | People who have helped or contributed to the development of this modpack. |
+| Finality 1.18.2 Changelog | Placeholder desc |
+| Finality 1.19.2 (Tau) Changelog | Placeholder desc |
 
 ***
 
