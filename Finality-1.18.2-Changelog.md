@@ -25,6 +25,8 @@ None at the moment.
 
 ## Mod additions
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
+* Added Variant Crafting Tables [Forge] by Kitteh6660
+  * At the suggestion of Jacqueline Vile
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
 * Added Create Enchantment Industries
