@@ -10,7 +10,7 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
   * Added Spice it Up! to this new chapter group to start the decor quests.
 
 ## Tome of Finality changes
-
+* Added entry `Recipe Conflicts` to explain to players what Polymorph does.
 
 ## Config changes
 * Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
