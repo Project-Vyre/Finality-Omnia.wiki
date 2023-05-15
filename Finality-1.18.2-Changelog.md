@@ -3,9 +3,9 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 
 * Someone pointed out to me that Quark's chest variations are not showing up and I looked into this issue. It turns out this is actually intended. By default, Quark disables its chest variations when the Woodworks by TeamAbnormals is installed to avoid overlap, but I have Polymorph to handle conflicting recipes. Honestly speaking, I prefer style of the chests from Woodworks over Quark's variations, so I will not be disabling the Anti-overlap feature built into Quark.
 
-## Questing and documentation changes
+## Documentation Changelog (1.18.2)
 All patch notes related to FTB Quests and the Tome of Finality.
-### FTB Quest changes
+### FTB Quests changes
 * Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
 * Added subtitle line "This is Create." to line 1 of the `Age of Creation` chapter.
 * Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
@@ -14,14 +14,14 @@ All patch notes related to FTB Quests and the Tome of Finality.
 ### Tome of Finality changes
 * Added entry `Recipe Conflicts` to explain to players what Polymorph does.
 
-## Core changes
+## Core changes (1.18.2)
 Changes that actually affect gameplay.
 
-### Config changes
+### Config changelog
 * Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
 
-### Recipe changes
-None at the moment.
+### Recipes changelog
+No recipe adjustments or changes at the moment.
 
 ### Item removals
 * Waystones related items
