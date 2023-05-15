@@ -11,8 +11,8 @@ If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is
 | ------------ | ---------- |
 | [Modpack Help & Advice](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki#modpack-help--advice) | General help oriented towards beginners new to modded Minecraft. |
 | Credits & Contributors | People who have helped or contributed to the development of this modpack. |
-| Finality 1.18.2 Changelog | Placeholder desc |
-| Finality 1.19.2 (Tau) Changelog | Placeholder desc |
+| Finality 1.18.2 Changelog | Finality in its prime. |
+| Finality 1.19.2 Changelog | The 1.19.2 variant of Finality. Tau was chosen as its "version" as it involves interstellar travel with Ad Astra. |
 
 ***
 
