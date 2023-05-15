@@ -24,8 +24,9 @@ to
 | Line # | Text |
 | --- | --- |
 | Line 1 | If you wish to play the modpack on its intended difficulty, set the difficulty to Hard. |
-| Line 2 | If you lose the Tome of Finality, it is reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the guidebook with two sticks! |
-| Line 3 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
+| Line 2 | For obvious reasons, this is optional. |
+| Line 3 | If you lose the Tome of Finality, it is reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the guidebook with two sticks! |
+| Line 4 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
 
 
 ### Tome of Finality changes
