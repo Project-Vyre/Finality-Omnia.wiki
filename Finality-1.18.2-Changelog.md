@@ -6,6 +6,8 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 ## FTB Quest changes
 * Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
 * Added subtitle line "This is Create." to line 1 of the `Age of Creation` chapter.
+* Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
+  * Added Spice it Up! to this new chapter group to start the decor quests.
 
 ## Tome of Finality changes
 
