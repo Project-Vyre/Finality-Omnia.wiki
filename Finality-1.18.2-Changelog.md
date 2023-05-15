@@ -3,29 +3,33 @@ Unfortunately I am thinking about removing a few mods from the modpack for perfo
 
 * Someone pointed out to me that Quark's chest variations are not showing up and I looked into this issue. It turns out this is actually intended. By default, Quark disables its chest variations when the Woodworks by TeamAbnormals is installed to avoid overlap, but I have Polymorph to handle conflicting recipes. Honestly speaking, I prefer style of the chests from Woodworks over Quark's variations, so I will not be disabling the Anti-overlap feature built into Quark.
 
-## FTB Quest changes
+## Questing and documentation changes
+All patch notes related to FTB Quests and the Tome of Finality.
+### FTB Quest changes
 * Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
 * Added subtitle line "This is Create." to line 1 of the `Age of Creation` chapter.
 * Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
   * Added Spice it Up! to this new chapter group to start the decor quests.
 
-## Tome of Finality changes
+### Tome of Finality changes
 * Added entry `Recipe Conflicts` to explain to players what Polymorph does.
 
-## Config changes
+## Core changes
+Changes that actually affect gameplay.
+
+### Config changes
 * Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
 
-
-## Recipe changes
+### Recipe changes
 None at the moment.
 
-## Item removals
+### Item removals
 * Waystones related items
   * Removed and hid Warp Plates
   * Removed and hid Warp Dust
   * Removed and hid Attuned Shards
 
-## Mod additions
+### Mod additions
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
@@ -44,7 +48,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Colossal Chests by kroeser
 * Added EnergeticcSheep by kroeser
 
-## Mod updates
+### Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
   * Fixed an issue with the structure set to avoid list not working, therefore fixing all issues with structure collision
   * Fixed a typo in the Sunken Ship advancement
@@ -53,7 +57,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Make sure to update the config pack if you're using!
 * Updated Cyclops Core by kroeser to `CyclopsCore-1.18.2-1.17.3`
 
-## Removed mods
+### Removed mods
 These three mods were removed as my FPS dropped considerably after installing these optimization mods on the 1.19.2 variant. Out of curiosity, I also removed the same three mods on the 1.18.2 variant. Surprisingly, FPS went back to tolerable levels.
 * Removed Better FPS - Render Distance
 * Removed Server Performance - Smooth Chunk Save
