@@ -30,9 +30,11 @@ to
 
 
 ### Tome of Finality changes
+* Added entry `A Serious Warning` to explain the consequences of the Wither Storm.
 * Added entry `Recipe Conflicts` to explain to players what Polymorph does.
 * Added new tooltip lines to the Tome of Finality.
 * Added a title for a spotlight page featuring the Ring of the Seven Curses to better fit. Also edited some text to make it clearer that it is permanent.
+* Added entry `Modified MC Recipes` entry in the Genesis category.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
