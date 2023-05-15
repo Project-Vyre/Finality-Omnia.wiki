@@ -13,6 +13,7 @@ All patch notes related to FTB Quests and the Tome of Finality.
 
 ### Tome of Finality changes
 * Added entry `Recipe Conflicts` to explain to players what Polymorph does.
+* Added new tooltip lines to the Tome of Finality.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
