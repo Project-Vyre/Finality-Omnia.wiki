@@ -41,7 +41,7 @@ Changes that actually affect gameplay.
 * Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
 
 ### Recipes changelog
-No recipe adjustments or changes at the moment.
+* For some reason I put the Beacon recipe to be exclusive to ExtendedCrafting's crafting tables. The recipe can now be used on regular crafting tables.
 
 ### Item removals
 * Waystones related items
