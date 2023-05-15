@@ -1,8 +1,11 @@
 # Version 0.5.7b (1.18.2)
 Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better.
 
-## Quest changes
+## FTB Quest changes
 * Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
+
+## Tome of Finality changes
+placeholder text
 
 ## Config changes
 * Remembered to set the water freezing temp for Hypothermic to 0.5 to match extremely cold environments. The default value of 1.5 simply felt too high of a threshold so any body or stream of water in typical biomes ended up freezing players. Will be synchronizing with the 1.19.2 variant of the modpack soon.
