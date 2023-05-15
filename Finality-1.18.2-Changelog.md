@@ -27,8 +27,6 @@ None at the moment.
 
 ## Mod additions
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
-* Added Variant Crafting Tables [Forge] by Kitteh6660
-  * At the suggestion of Jacqueline Vile
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
 * Added Create Enchantment Industries
@@ -41,6 +39,10 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Elytra Bounce
 * Added Etched
   * Thank you to Juni Knytt from the Create Discord server for showing me these mods ^-^
+* Added Variant Crafting Tables [Forge] by Kitteh6660
+  * At the suggestion of Jacqueline Vile
+* Added Colossal Chests by kroeser
+* Added EnergeticcSheep by kroeser
 
 ## Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
@@ -49,6 +51,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Added lore books by Mothrin to the Witch's Treestump
   * Added lore books by Hisakid to the Haunted Manor
   * Make sure to update the config pack if you're using!
+* Updated Cyclops Core by kroeser to `CyclopsCore-1.18.2-1.17.3`
 
 ## Removed mods
 These three mods were removed as my FPS dropped considerably after installing these optimization mods on the 1.19.2 variant. Out of curiosity, I also removed the same three mods on the 1.18.2 variant. Surprisingly, FPS went back to tolerable levels.
