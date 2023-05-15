@@ -10,10 +10,24 @@ All patch notes related to FTB Quests and the Tome of Finality.
 * Added subtitle line "This is Create." to line 1 of the `Age of Creation` chapter.
 * Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
   * Added Spice it Up! to this new chapter group to start the decor quests.
+* Changed description lines on `Hi! Welcome to Finality` from:
+
+| Line 1 | Ensure your difficulty is on Hard for maximum suffering. |
+| Line 2 | Patchouli book granting has been fixed! | 
+| Line 3 | If you lose it, it's reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the book with two sticks! |
+| Line 4 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
+
+to
+
+| Line 1 | If you wish to play the modpack on its intended difficulty, set the difficulty to Hard. |
+| Line 2 | If you lose the Tome of Finality, it is reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the guidebook with two sticks! |
+| Line 3 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
+
 
 ### Tome of Finality changes
 * Added entry `Recipe Conflicts` to explain to players what Polymorph does.
 * Added new tooltip lines to the Tome of Finality.
+* Added a title for a spotlight page featuring the Ring of the Seven Curses to better fit. Also edited some text to make it clearer that it is permanent.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
