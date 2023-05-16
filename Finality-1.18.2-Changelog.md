@@ -1,5 +1,5 @@
 # Version 0.5.7b (1.18.2)
-Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better.
+Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better. This update *will* require a world regeneration as structure mods have been added. 
 
 * Just updated the modpack icon with a cube instead of a sphere.
 
