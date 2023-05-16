@@ -51,6 +51,10 @@ Changes that actually affect gameplay.
 
 ### Recipes changelog
 * For some reason I put the Beacon recipe to be exclusive to ExtendedCrafting's crafting tables. The recipe can now be used on regular crafting tables.
+* Fixed Create: Stuff & Additions recipes for the following items. Interestingly there were a few typos from the mod's jar file directly. The items `minecraft:copper_nugget` and `create:crushed_brass_ore` were listed as outcomes, but neither **actually exist**. 
+  * Steam Engine 
+  * Heat Engine
+  * Hydraulic Engine
 
 ### Item removals
 * Waystones related items
