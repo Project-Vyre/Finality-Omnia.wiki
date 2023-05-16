@@ -15,6 +15,7 @@ All patch notes related to FTB Quests and the Tome of Finality.
 * Added the Sustenance chapter group to meet parity with the Tome of Finality.
 * Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
   * Added Spice it Up! to this new chapter group to start the decor quests.
+* Added a dedicated entry for The Graveyard.
 * Changed description lines on `Hi! Welcome to Finality` from:
 
 | Line # | Text |
