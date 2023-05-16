@@ -1,4 +1,6 @@
-[Home](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki)
+# [Home](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki)
+* Placeholder text
+* Placeholder text
 
 # Changelogs
 * [Finality Changelog](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Finality-1.18.2-Changelog) 
