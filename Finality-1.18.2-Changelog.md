@@ -110,9 +110,8 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Updated Cyclops Core by kroeser to `CyclopsCore-1.18.2-1.17.3`
 
 ### Removed mods
-These three mods were removed as my FPS dropped considerably after installing these optimization mods on the 1.19.2 variant. Out of curiosity, I also removed the same three mods on the 1.18.2 variant. Surprisingly, FPS went back to tolerable levels.
+These two mods were removed as my FPS dropped considerably after installing these optimization mods on the 1.19.2 variant. Out of curiosity, I also removed the same three mods on the 1.18.2 variant. Surprisingly, FPS went back to tolerable levels.
 * Removed Better FPS - Render Distance
-* Removed Server Performance - Smooth Chunk Save
 * Removed Dynamic View
 
 ***
