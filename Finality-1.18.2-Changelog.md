@@ -80,6 +80,11 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Carried over from the 1.19.2 variant of the modpack.
 * Added Better Third Person 
   * Another QoL mod that I forgot to add... *sigh*
+* Added Boat Break Fix by ElocinDev
+* Added Vinery - Let's Do Wine! by satisfyL
+  * Re-adding this.
+* Added [Gardens of the Dead by ochotonida](https://www.curseforge.com/minecraft/mc-mods/gardens-of-the-dead)
+  * Re-adding this.
 * Added Create: Central Kitchen
 * Added Some Assembly Required
 * Added Molten Vents
