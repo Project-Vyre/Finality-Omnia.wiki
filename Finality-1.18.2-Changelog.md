@@ -64,6 +64,8 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Just carrying this over from the 1.19.2 variant of the modpack.
 * Added Create Enchantment Industries
   * Apparently forgot to add this one over from the 1.19.2 variant as well.
+* Added Create Deco
+  * Carried over from the 1.19.2 variant of the modpack.
 * Added Create: Central Kitchen
 * Added Some Assembly Required
 * Added Molten Vents
