@@ -10,6 +10,7 @@ All patch notes related to FTB Quests and the Tome of Finality.
 ### FTB Quests changes
 * Moved Wither Storm to the top of the FTB Quests lists to make it more visible as I don't want it to be a *late* endgame mod as it destroys the overworld. I will be adding alternative recipes later on for players who want to acquire the Withered Beacon without having to fight the Wither Storm at all.
 * Added subtitle line "This is Create." to line 1 of the `Age of Creation` chapter.
+* Added the Sustenance chapter group to meet parity with the Tome of Finality.
 * Moved Create's Architect Age chapter to a new chapter group `Architecture and Decor`
   * Added Spice it Up! to this new chapter group to start the decor quests.
 * Changed description lines on `Hi! Welcome to Finality` from:
