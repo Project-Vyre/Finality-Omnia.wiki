@@ -1,9 +1,8 @@
-# Home
+# [Home](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki)
 
 # Changelogs
-* Finality 
-* Finality Tau
+* [Finality Changelog](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Finality-1.18.2-Changelog) 
+* [Finality Tau Changelog](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Finality-1.19.2-Changelog)
 
-# Contributors
-
-# Vision
+# Miscellaneous
+* [Credits & Contributors](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Credits-&-Contributors)
