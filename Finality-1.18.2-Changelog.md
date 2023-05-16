@@ -41,6 +41,7 @@ to
 * Added more information into certain entries in the Momentum category.
 * Added the Create: Central Kitchen entry in the Sustenance category.
 * Added the BIG SANDWICH entry in the Sustenance category.
+* Added more text to previously existing Sustenance entries.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
