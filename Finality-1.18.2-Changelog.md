@@ -85,6 +85,8 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Re-adding this.
 * Added [Gardens of the Dead by ochotonida](https://www.curseforge.com/minecraft/mc-mods/gardens-of-the-dead)
   * Re-adding this.
+* Added [Twigs](https://www.curseforge.com/minecraft/mc-mods/twigs)
+  * Re-adding this.
 * Added Create: Central Kitchen
 * Added Some Assembly Required
 * Added Molten Vents
