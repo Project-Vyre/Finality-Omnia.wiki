@@ -60,6 +60,8 @@ Changes that actually affect gameplay.
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
+* Added Decorative Blocks
+  * Just carrying this over from the 1.19.2 variant of the modpack.
 * Added Create Enchantment Industries
   * Apparently forgot to add this one over from the 1.19.2 variant as well.
 * Added Create: Central Kitchen
