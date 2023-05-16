@@ -87,6 +87,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Re-adding this.
 * Added [Twigs](https://www.curseforge.com/minecraft/mc-mods/twigs)
   * Re-adding this.
+* Re-added Server Performance - Smooth Chunk by someaddon
 * Added Create: Central Kitchen
 * Added Some Assembly Required
 * Added Molten Vents
