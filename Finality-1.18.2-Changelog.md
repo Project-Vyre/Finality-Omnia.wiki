@@ -29,8 +29,8 @@ to
 
 | Line # | Text |
 | --- | --- |
-| Line 1 | If you wish to play the modpack on its intended difficulty, set the difficulty to Hard. |
-| Line 2 | For obvious reasons, this is optional. |
+| Line 1 | If you wish to play the modpack on its intended difficulty, set the difficulty to Hard. For obvious reasons, this is optional. |
+| Line 2 | The rest of the chapters can be accessed after you click the checkmark here and move your cursor to the left edge of your screen. |
 | Line 3 | If you lose the Tome of Finality, it is reclaimable from Emergency Items (broken heart icon) on the right. You can also craft the guidebook with two sticks! |
 | Line 4 | Also, take the time now to SET YOUR KEYBINDS, only if you want to." |
 
