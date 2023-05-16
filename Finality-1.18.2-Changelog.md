@@ -58,6 +58,7 @@ Changes that actually affect gameplay.
   * Steam Engine 
   * Heat Engine
   * Hydraulic Engine
+* Added alternative recipes to acquire the Withered Nether Star, Tainted Flesh Blocks and Tainted Glass.
 
 ### Item removals
 * Waystones related items
