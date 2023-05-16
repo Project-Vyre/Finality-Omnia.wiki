@@ -70,7 +70,7 @@ Changes that actually affect gameplay.
 Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
-* Added SereneSeasons a Glitchfiend mod.
+* Added SereneSeasons, a Glitchfiend mod.
   * This was supposed to be added to both variants of the modpack, but now it's here.
 * Added Decorative Blocks
   * Just carrying this over from the 1.19.2 variant of the modpack.
