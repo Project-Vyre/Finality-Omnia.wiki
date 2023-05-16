@@ -1,4 +1,6 @@
 # Version 0.5.7b (1.18.2)
+**Notice: Modpack version 0.5.7b is not yet out!**
+
 Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better. This update *will* require a world regeneration as structure mods have been added. 
 
 * Just updated the modpack icon with a cube instead of a sphere.
@@ -74,6 +76,8 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * Apparently forgot to add this one over from the 1.19.2 variant as well.
 * Added Create Deco
   * Carried over from the 1.19.2 variant of the modpack.
+* Added Better Third Person 
+  * Another QoL mod that I forgot to add... *sigh*
 * Added Create: Central Kitchen
 * Added Some Assembly Required
 * Added Molten Vents
