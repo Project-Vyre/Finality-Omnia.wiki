@@ -6,3 +6,4 @@
 
 # Miscellaneous
 * [Credits & Contributors](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Credits-&-Contributors)
+* [Vision](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Vision)
