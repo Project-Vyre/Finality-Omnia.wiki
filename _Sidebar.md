@@ -1,6 +1,6 @@
 # [Home](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki)
-* Placeholder text
-* Placeholder text
+* [Trello Board](https://trello.com/b/60JjUmBh)
+* [Click me for the better wiki!](https://project-vyre.github.io/mc-web/)
 
 # Changelogs
 * [Finality Changelog](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Finality-1.18.2-Changelog) 
