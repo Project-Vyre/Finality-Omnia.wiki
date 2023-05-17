@@ -9,6 +9,9 @@ Work in progress.
 * Added [Gardens of the Dead by ochotonida](https://www.curseforge.com/minecraft/mc-mods/gardens-of-the-dead)
   * Re-adding this.
 
+## Mod updates
+* Updated Botania from `Botania-1.19.2-438-FORGE.jar` to `Botania-1.19.2-439-FORGE.jar`
+
 ***
 
 # v0.3.8b Changelog
