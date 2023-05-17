@@ -3,8 +3,8 @@
 
 Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better. This update *will* require a world regeneration as structure mods have been added. 
 
-* Just updated the modpack icon with a cube instead of a sphere.
-
+* Updated the modpack icon with a cube instead of a sphere.
+* Fixed typo in one of my assets in FancyMenu
 * Someone pointed out to me that Quark's chest variations are not showing up and I looked into this issue. It turns out this is actually intended. By default, Quark disables its chest variations when the Woodworks by TeamAbnormals is installed to avoid overlap, but I have Polymorph to handle conflicting recipes. Honestly speaking, I prefer style of the chests from Woodworks over Quark's variations, so I will not be disabling the Anti-overlap feature built into Quark.
 
 ## Documentation Changelog (1.18.2)
