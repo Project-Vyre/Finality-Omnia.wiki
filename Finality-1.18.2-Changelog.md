@@ -114,6 +114,8 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
 These two mods were removed as my FPS dropped considerably after installing these optimization mods on the 1.19.2 variant. Out of curiosity, I also removed the same three mods on the 1.18.2 variant. Surprisingly, FPS went back to tolerable levels.
 * Removed Better FPS - Render Distance
 * Removed Dynamic View
+* Removed Sons of Sins
+  * May make a return at some point, but for now it is being removed because of the loud sounds, will make adjustments in the resourcepack to fix this in another update.
 
 ***
 
