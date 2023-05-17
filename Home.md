@@ -3,6 +3,8 @@
 Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
 
+**If you have not read already, the modpack is far from finished. Assume there might be a new update for the modpack every few days, even if an update is very minor.**
+
 Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
 
 If you don't like using the GitHub Wiki, the GitHub Pages version of the wiki is being worked on. You can visit it with the following link: https://project-vyre.github.io/mc-web/
