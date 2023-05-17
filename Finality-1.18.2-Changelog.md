@@ -45,6 +45,7 @@ to
 * Added the Create: Central Kitchen entry in the Sustenance category.
 * Added the BIG SANDWICH entry in the Sustenance category.
 * Added more text to previously existing Sustenance entries.
+* Added Technology category for other tech related entries.
 
 ## Core changes (1.18.2)
 Changes that actually affect gameplay.
@@ -98,6 +99,7 @@ Six new mod additions, and two carried over from the 1.19.2 modpack variant.
   * At the suggestion of Jacqueline Vile
 * Added Colossal Chests by kroeser
 * Added EnergeticcSheep by kroeser
+* Added Atmospheric by TeamAbnormals
 
 ### Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
