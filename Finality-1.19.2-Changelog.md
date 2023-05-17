@@ -3,6 +3,12 @@ Currently prioritizing the 1.18.2 version to make it easier for me to transfer s
 # v0.3.9b Changelog
 Work in progress.
 
+## Mod additions
+* Added Vinery - Let's Do Wine! by satisfyL
+  * Re-adding this.
+* Added [Gardens of the Dead by ochotonida](https://www.curseforge.com/minecraft/mc-mods/gardens-of-the-dead)
+  * Re-adding this.
+
 ***
 
 # v0.3.8b Changelog
