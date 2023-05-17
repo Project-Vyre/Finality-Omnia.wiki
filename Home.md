@@ -3,7 +3,7 @@
 Welcome to the Finality modpack wiki!
 This wiki is currently a work in progress and many updates will be made over time. Changelogs, recipes and tips are going to be located on the RIGHT side of your screen!
 
-**If you have not read already, the modpack is far from finished. Assume there might be a new update for the modpack every few days, even if an update is very minor.**
+**If you have not read already, the modpack is far from finished. Assume there might be a new update for the modpack every few days, even if an update is very minor. Always backup your structures with Create's Schematic and Quill item, as well as your world seed. You may need to regenerate your world with each update, though I will mention this in the changelog in the first few lines.**
 
 Also, you can check the Trello page here to see our progress on the modpack: https://trello.com/b/60JjUmBh
 
