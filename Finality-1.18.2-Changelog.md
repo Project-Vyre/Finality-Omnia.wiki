@@ -1,5 +1,6 @@
 # Version 0.5.7b (1.18.2)
 **Notice: Modpack version 0.5.7b is not yet out!**
+**The changelog for Version 0.5.7b is starting to grow a bit large, so I have made the decision to move to the GitHub Pages wiki which is far easier to manage. Go here instead: https://project-vyre.github.io/finality-wiki/**
 
 Unfortunately I am thinking about removing a few mods from the modpack for performance reasons, but this might be for the better. This update *will* require a world regeneration as structure mods have been added. 
 
