@@ -68,7 +68,7 @@ Changes that actually affect gameplay.
   * Removed and hid Attuned Shards
 
 ### Mod additions
-Six new mod additions, and three carried over from the 1.19.2 modpack variant.
+Several new mod additions, and three carried over from the 1.19.2 modpack variant.
 * Added Hypothermic by MuffinsQw
   * Just carrying this over from the 1.19.2 variant of the modpack.
 * Added SereneSeasons, a Glitchfiend mod.
@@ -101,6 +101,8 @@ Six new mod additions, and three carried over from the 1.19.2 modpack variant.
 * Added EnergeticcSheep by kroeser
 * Added Atmospheric by TeamAbnormals
 * Added Picke Tweaks by BlakeBr0
+* Added [Wormhole (Portals) by SuperMartijn642](https://www.curseforge.com/minecraft/mc-mods/wormhole-portals)
+* Added [Connected Glass by SuperMartijn642](https://www.curseforge.com/minecraft/mc-mods/connected-glass)
 
 ### Mod updates
 * Updated Integrated Dungeons and Structures by CraisinLord to version `idas_forge-1.6.4+1.18.2.jar`. His changelog can be read below. However, this also means that I have to update the config pack soooo yeah... You can regenerate your world in case there are Interated Dungeons / Structures that have been affected by this.
