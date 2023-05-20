@@ -1,3 +1,5 @@
+We moved here! https://project-vyre.github.io/finality-wiki
+
 # Music Credits
 Please check out Cjbeards, very awesome music! [Cjbeards music is free use as mentioned here](https://docs.google.com/spreadsheets/d/1ZTM7nf4Uia19c-NQheqPnLAk1Bs6NS6XZiLt7Mk4Z1Q/edit#gid=0), but please check his [channel on YouTube.](https://www.youtube.com/channel/UCarvKz1XSCON68oeSZ1mlkg) I do not own any of his work or music. 
 * [menu1.ogg] [Heart of the Wicked - Cjbeards](https://youtu.be/ZsKEZUgKaXg) {You may recognize this from FTB Legend of the Eyes.}
