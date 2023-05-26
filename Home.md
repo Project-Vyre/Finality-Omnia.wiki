@@ -2,7 +2,7 @@
 
 Welcome to the Finality modpack wiki!
 
-I have made the decision to move to the GitHub Pages wiki, please go there instead: https://project-vyre.github.io/finality-wiki/
+I have made the decision to move to the GitHub Pages wiki for changelog related things, please go there instead: https://project-vyre.github.io/finality-wiki/
 
 **If you have not read already, the modpack is far from finished. Assume there might be a new update for the modpack every few days, even if an update is very minor. Always backup your structures with Create's Schematic and Quill item, as well as your world seed. You may need to regenerate your world with each update, though I will mention this in the changelog in the first few lines.**
 
