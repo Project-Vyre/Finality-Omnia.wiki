@@ -1,7 +1,6 @@
 # [Home](https://github.com/Project-Vyre/Finality-Minecraft-Things/wiki)
 * [Trello Board](https://trello.com/b/60JjUmBh)
-* [Known Issues](https://github.com/CelestialAbyss/Finality-Minecraft-Things/wiki/Known-Issues)
-* [Moved to the new wiki!](https://project-vyre.github.io/mc-web/)
+* [Known Issues](https://github.com/Project-Vyre/Finality-Minecraft-Things/wiki/Known-Issues)
 
 # Changelogs
 
